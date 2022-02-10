@@ -9,3 +9,7 @@ Continuing to work on the SRS document sheet. A group member fixed our formattin
 ## Feb 8 - 3rd Meeting
 Meeting started in person around 7:00 PM.
 Finishing the SRS document sheet. Group discussion on figuring out some of the sections and planning the next meetings before Sprint 1 due date.
+
+## Feb 9 - 4th Meeting
+Meeting started around 6:00 PM.
+Almost finished with the SRS document. Making final touches on and reviewing the SRS and completing the requirements on the excel document.
