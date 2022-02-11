@@ -26,7 +26,7 @@ Risk: low
 * Be able to search friends. 
 * Be able to send request much like messages to the user's friends. 
 
-# Core Feature Account
+# Core Feature 3: Account
 ## User Story 1: Creating User Account
 As a user I want to be able to create a username and password and fill in the information for my account.
 Feature Type: Core
@@ -41,3 +41,14 @@ Risk: High
 * Creating the method to insert the information from the user into the database.
 
 ## User Story 2: Delete Account
+As a user I want the software on the website to allow me to remove an existing account.
+Feature Type: Core
+Priority: High
+Risk: High
+
+### User substory
+* The user should be able to click delete account and the existing account will be removed.
+
+### Task Breakdown
+* Creating the method to remove the selected information based on the existing account selected to be deleted.
+* Removing the information about the existing account from the database.
