@@ -25,3 +25,6 @@ Risk: low
 ### Task Breakdown
 * Be able to search friends. 
 * Be able to send request much like messages to the user's friends. 
+
+# Core Feature Account
+## User Story 1: Creating User Account
