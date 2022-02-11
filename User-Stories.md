@@ -11,3 +11,17 @@ Risk: low
 ### Task Breakdown
 * Create a database for previous posts
 * make them sort or filter out all not pertinent to the currently viewed account
+
+# Core Feature 2: Friend Request
+## User Story 2: Friend Request
+This feature allows the user to interact with other user's profiles by adding them to a list that allows them to message or check the other user's activity more easily. But in order to so the other user has to accept the request sent by the user in order for them to be added to that list. 
+Feature type: core
+Priority: Medium
+Risk: low
+
+### User substory
+* The user should be able to send/receive a friend request.
+
+### Task Breakdown
+* Be able to search friends. 
+* Be able to send request much like messages to the user's friends. 
