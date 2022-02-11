@@ -28,3 +28,16 @@ Risk: low
 
 # Core Feature Account
 ## User Story 1: Creating User Account
+As a user I want to be able to create a username and password and fill in the information for my account.
+Feature Type: Core
+Priority: High
+Risk: High
+
+### User substory
+* The user should be able to click create account and input the information needed.
+
+### Task Breakdown
+* Create a database for the user accounts
+* Creating the method to insert the information from the user into the database.
+
+## User Story 2: Delete Account
