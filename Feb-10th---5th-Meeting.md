@@ -1,0 +1,1 @@
+This meeting was to finish up any changes that need to be made in the GitHub. Basically, this meeting is to finalize any files for submission on Canvas. 
