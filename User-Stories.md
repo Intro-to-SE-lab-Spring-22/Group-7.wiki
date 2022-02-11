@@ -5,9 +5,9 @@ Feature type: core
 Priority: High
 Risk: low
 
-###User substory
+### User substory
 * The user should be able to load the timeline of any account they know the username of.
 
-###Task Breakdown
+### Task Breakdown
 * Create a database for previous posts
 * make them sort or filter out all not pertinent to the currently viewed account
