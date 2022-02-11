@@ -52,3 +52,17 @@ Risk: High
 ### Task Breakdown
 * Creating the method to remove the selected information based on the existing account selected to be deleted.
 * Removing the information about the existing account from the database.
+
+## User Story 3: Update Account
+As a user I want the software to be able to let me update my account and the new information into the database.
+Feature Type: Core
+Priority: Middle
+Risk: High
+
+### User substory
+* The user should be able to select update information and be given the option of what information the user wants to update.
+
+### Task Breakdown
+* Creating the method to remove the old information from the database.
+* Creating the method to add the new updated information back into the same area on the database.
+* Letting the user know that the information was updated after changes are made.
