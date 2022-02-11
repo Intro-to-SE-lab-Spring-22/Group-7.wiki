@@ -1,4 +1,4 @@
-# Core Feature 1 : timeline
+# Core Feature 1 : Timeline
 ## User Story 1: view timeline
 As a user I want to be be able to view the timelines of myself and others
 Feature type: core
