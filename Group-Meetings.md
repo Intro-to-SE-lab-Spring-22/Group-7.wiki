@@ -14,5 +14,5 @@ Finishing the SRS document sheet. Group discussion on figuring out some of the s
 Meeting started around 6:00 PM.
 Almost finished with the SRS document. Making final touches on and reviewing the SRS and completing the requirements on the excel document.
 
-## Feb 9 - 4th Meeting
+## Feb 10 - 5th Meeting
 This meeting was to finish up any changes that need to be made in the GitHub. Basically, this meeting is to finalize any files for submission on Canvas.
