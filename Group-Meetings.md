@@ -17,3 +17,7 @@ Almost finished with the SRS document. Making final touches on and reviewing the
 ## Feb 10 - 5th Meeting
 Meeting started around 8:30 PM.
 This meeting was to finish up any changes that need to be made in the GitHub. Basically, this meeting is to finalize any files for submission on Canvas.
+
+## Feb 15 - 6th Meeting
+Meeting started around 7:00 PM. 
+Starting on sprint 2. Discussing assignments to each group member while discussing on what to include on both the diagrams.
