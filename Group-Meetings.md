@@ -21,3 +21,7 @@ This meeting was to finish up any changes that need to be made in the GitHub. Ba
 ## Feb 15 - 6th Meeting
 Meeting started around 7:00 PM. 
 Starting on sprint 2. Discussing assignments to each group member while discussing on what to include on both the diagrams.
+
+## Feb 17 - 7th Meeting
+Meeting started around 5:20 PM.
+Discussing and working on Class Diagram while discussing future meetings and scheduling,
