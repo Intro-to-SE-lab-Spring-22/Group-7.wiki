@@ -24,4 +24,8 @@ Starting on sprint 2. Discussing assignments to each group member while discussi
 
 ## Feb 17 - 7th Meeting
 Meeting started around 5:20 PM.
-Discussing and working on Class Diagram while discussing future meetings and scheduling,
+Discussing and working on Class Diagram while discussing future meetings and scheduling.
+
+## Feb 21 - 8th Meeting
+Meeting started around 6:30 PM>
+Working on excel requirements for sheet. Beginning code for the website while finishing diagrams.
