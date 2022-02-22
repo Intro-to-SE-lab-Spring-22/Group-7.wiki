@@ -6,11 +6,11 @@ Priority: High
 Risk: low
 
 ### User substory
-* The user should be able to load the timeline of any account they know the username of.
+* The user should be able to load and view the timeline of any account that the user searches for.
 
 ### Task Breakdown
-* Create a database for previous posts
-* make them sort or filter out all not pertinent to the currently viewed account
+* Creating a database for previous posts 
+* Creating a function to be able to display all the posts made by the user on their profile and being able to view the history of the posts on other user's profiles when viewing their profile.
 
 # Core Feature 2: Friend Request
 ## User Story 2: Friend Request
