@@ -1,6 +1,6 @@
 # Core Feature 1 : Timeline
 ## User Story 1: View Timeline
-As a user I want to be be able to view the timelines of myself and others
+The feature allows users to be able to view their history of their posts that is on their profile while being able to also view other user's histories of posts as well. The user needs to make sure that they view the profile first before being able to view the other user's timeline. 
 Feature type: core
 Priority: High
 Risk: low
