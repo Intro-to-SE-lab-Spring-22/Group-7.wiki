@@ -27,5 +27,9 @@ Meeting started around 5:20 PM.
 Discussing and working on Class Diagram while discussing future meetings and scheduling.
 
 ## Feb 21 - 8th Meeting
-Meeting started around 6:30 PM>
+Meeting started around 6:30 PM
 Working on excel requirements for sheet. Beginning code for the website while finishing diagrams.
+
+## Feb 22 - 9th Meeting
+Meeting started around 6:30 PM
+Figuring out scheduling, working on class diagram while discussing test cases for code.
