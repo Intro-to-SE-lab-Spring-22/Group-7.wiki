@@ -33,3 +33,7 @@ Working on excel requirements for sheet. Beginning code for the website while fi
 ## Feb 22 - 9th Meeting
 Meeting started around 6:30 PM
 Figuring out scheduling, working on class diagram while discussing test cases for code.
+
+## March 7 - 10th Meeting
+Meeting started around 8:00 PM
+Finishing the Sequence Diagram, posting on Github. Discussing presentation about Sprint 2. 
