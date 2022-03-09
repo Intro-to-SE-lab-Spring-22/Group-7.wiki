@@ -37,3 +37,7 @@ Figuring out scheduling, working on class diagram while discussing test cases fo
 ## March 7 - 10th Meeting
 Meeting started around 8:00 PM
 Finishing the Sequence Diagram, posting on Github. Discussing presentation about Sprint 2. 
+
+## March 8 - 11th Meeting
+Meeting started around 6:30 PM.
+Demonstrating functionality to TA, finishing Sprint 2 requirements.
