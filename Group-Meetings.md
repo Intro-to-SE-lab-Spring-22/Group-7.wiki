@@ -41,3 +41,7 @@ Finishing the Sequence Diagram, posting on Github. Discussing presentation about
 ## March 8 - 11th Meeting
 Meeting started around 6:30 PM.
 Demonstrating functionality to TA, finishing Sprint 2 requirements.
+
+## March 9 - 12th Meeting
+Meeting started around 8:00 PM.
+Finishing Spring 2 Requirements while discussing future plans on Sprint 3
