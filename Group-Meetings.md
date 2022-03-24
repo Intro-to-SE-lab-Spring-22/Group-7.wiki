@@ -47,5 +47,9 @@ Meeting started around 8:00 PM.
 Finishing Spring 2 Requirements while discussing future plans on Sprint 3
 
 ## March 22 - 13th Meeting
-Meeting started around 6:40 PM>
+Meeting started around 6:40 PM.
 Discussing how to sort out assignments for Sprint 3 while discussing documentation on the template.
+
+## March 24 - 14th Meeting
+Meeting started around 6:30 PM. 
+Working on Grading Rubric for Sprint 3 and the document "Test Plan Template"
