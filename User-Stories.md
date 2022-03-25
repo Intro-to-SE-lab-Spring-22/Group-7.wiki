@@ -15,16 +15,17 @@ Risk: Low
 # Core Feature 2: Friend Request
 ## User Story 2: Friend Request
 This feature allows the user to interact with other user's profiles by adding them to a list that allows them to message or check the other user's activity more easily. But in order to so the other user has to accept the request sent by the user in order for them to be added to that list. 
-Feature type: core
+Feature type: Core
 Priority: Medium
-Risk: low
+Risk: Low
 
-### User Substory
-* The user should be able to send/receive a friend request.
+### User Sub-story
+* The user should be able to send/receive a friend request to other users.
 
 ### Task Breakdown
-* Be able to search friends. 
-* Be able to send request much like messages to the user's friends. 
+* Be able to search function for users on the website. 
+* A function to be able to send request to a specific user and the user receiving that request.
+* A function to display friend's list on the user's profile. 
 
 # Core Feature 3: Account
 ## User Story 1: Creating User Account
@@ -33,7 +34,7 @@ Feature Type: Core
 Priority: High
 Risk: High
 
-### User substory
+### User Sub-story
 * The user should be able to click create account and input the information needed.
 
 ### Task Breakdown
@@ -46,7 +47,7 @@ Feature Type: Core
 Priority: High
 Risk: High
 
-### User substory
+### User Sub-Story
 * The user should be able to click delete account and the existing account will be removed.
 
 ### Task Breakdown
@@ -59,7 +60,7 @@ Feature Type: Core
 Priority: Middle
 Risk: High
 
-### User substory
+### User Sub-story
 * The user should be able to select update information and be given the option of what information the user wants to update.
 
 ### Task Breakdown
