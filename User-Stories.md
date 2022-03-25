@@ -1,12 +1,12 @@
 # Core Feature 1 : Timeline
 ## User Story 1: View Timeline
-The feature allows users to be able to view their history of their posts that is on their profile while being able to also view other user's histories of posts as well. The user needs to make sure that they view the profile first before being able to view the other user's timeline. 
-Feature type: core
+The feature allows users to be able to view their history of their posts that is on their profile while being able to also view other user's histories of posts as well. The user needs to make sure that they view the profile first before being able to view the other user's timelines. 
+Feature type: Core
 Priority: High
-Risk: low
+Risk: Low
 
-### User substory
-* The user should be able to load and view the timeline of any account that the user searches for.
+### User Sub-story
+* The user should be able to load and view the timeline on their account and any account that the user searches for.
 
 ### Task Breakdown
 * Creating a database for previous posts 
@@ -19,7 +19,7 @@ Feature type: core
 Priority: Medium
 Risk: low
 
-### User substory
+### User Substory
 * The user should be able to send/receive a friend request.
 
 ### Task Breakdown
