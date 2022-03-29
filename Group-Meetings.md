@@ -53,3 +53,7 @@ Discussing how to sort out assignments for Sprint 3 while discussing documentati
 ## March 24 - 14th Meeting
 Meeting started around 6:30 PM. 
 Working on Grading Rubric for Sprint 3 and the document "Test Plan Template"
+
+## March 29 - 15th Meeting
+Meeting started around 7:00 PM.
+Working on Sprint 3 requirements.
