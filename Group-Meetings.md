@@ -57,3 +57,7 @@ Working on Grading Rubric for Sprint 3 and the document "Test Plan Template"
 ## March 29 - 15th Meeting
 Meeting started around 7:00 PM.
 Working on Sprint 3 requirements.
+
+## March 31 - 16th Meeting
+Meeting started around 8:00 PM.
+Working on Spring 3 requirements continuation while discussing future plans for Sprint 4.
