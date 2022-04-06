@@ -61,3 +61,7 @@ Working on Sprint 3 requirements.
 ## March 31 - 16th Meeting
 Meeting started around 8:00 PM.
 Working on Spring 3 requirements continuation while discussing future plans for Sprint 4.
+
+## April 5 - 17th Meeting
+Meeting started around 8:00 PM.
+Continuation on working on the requirements for Sprint 3.
