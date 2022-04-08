@@ -65,3 +65,7 @@ Working on Spring 3 requirements continuation while discussing future plans for 
 ## April 5 - 17th Meeting
 Meeting started around 8:00 PM.
 Continuation on working on the requirements for Sprint 3.
+
+## April 7 - 18th Meeting
+Meeting started around 6:30 PM.
+Finishing requirements for the rubric on Sprint 3. Making plans for Sprint 4.
