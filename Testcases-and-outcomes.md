@@ -1,3 +1,4 @@
 When the testcases are ran the output is 
-[results.txt](https://github.com/Intro-to-SE-lab-Spring-22/Group-7/files/8456107/results.txt)
 
+Found 15 test(s).
+System check identified no issues (0 silenced).
