@@ -73,3 +73,7 @@ Finishing requirements for the rubric on Sprint 3. Making plans for Sprint 4.
 ## April 19 - 19th Meeting
 Meeting started around 7:30 PM.
 Working on Sprint 4 requirements.
+
+##April 21 - 20th Meeting
+Meeting started around 6:40 PM.
+Continuation on working on the requirements for Sprint 4.
