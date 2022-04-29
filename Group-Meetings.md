@@ -77,3 +77,7 @@ Working on Sprint 4 requirements.
 ##April 21 - 20th Meeting
 Meeting started around 6:40 PM.
 Continuation on working on the requirements for Sprint 4.
+
+##April 28 - 21th Meeting
+Meeting started around 6:40 PM.
+Finishing Sprint 4
